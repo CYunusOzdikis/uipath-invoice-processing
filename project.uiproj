@@ -1,0 +1,6 @@
+{
+  "Name": "CahitYunusOzdikis_Native_InvoiceRegexAutomation",
+  "ProjectType": "Process",
+  "Description": "fatura regex otomasyonu",
+  "MainFile": "Main.xaml"
+}

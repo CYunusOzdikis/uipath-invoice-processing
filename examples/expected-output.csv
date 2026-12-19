@@ -1,0 +1,6 @@
+Invoice No,Customer Name,Date,Ship Mode,Item Name,Quantity,Product Code,Subtotal,Total,Order ID
+90001,Demo Customer 1,Jan 5 2026,Standard Class,Desk Lamp,1,DEM-IT-1001,$15.00,$15.00,DEMO-0001
+90002,Demo Customer 2,Jan 6 2026,First Class,Notebook Set,2,DEM-IT-1002,$40.00,$40.00,DEMO-0002
+90003,Demo Customer 3,Jan 7 2026,Second Class,USB Cable,3,DEM-IT-1003,$75.00,$75.00,DEMO-0003
+90004,Demo Customer 4,Jan 8 2026,Same Day,Office Chair,4,DEM-IT-1004,$120.00,$120.00,DEMO-0004
+90005,Demo Customer 5,Jan 9 2026,Standard Class,Storage Box,5,DEM-IT-1005,$175.00,$175.00,DEMO-0005
